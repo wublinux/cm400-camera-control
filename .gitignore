@@ -1,0 +1,30 @@
+# Local captures contain device paths, serial numbers and physical observations.
+/cm400-*.json
+/cm400-*.jsonl
+/cm400-*.bin
+/cm400-*.pid
+/cm400-*.log
+/cm400-*.png
+/CM400-manual-spec.webp
+/README-local-history.md
+
+# Historical notes and superseded experiments remain local.
+/CM400-diagnosis.md
+/CM400-capabilities.md
+/CM400-protocol.md
+/CameraExperiment.cs
+/Test-CM400Candidate.ps1
+/CM400-Research.ps1
+/Open-CM400-Research.cmd
+
+/dist/
+*.zip
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+*.user
+*.suo
+*.lnk
+.env
+.env.*
