@@ -1,8 +1,9 @@
 ﻿param(
     [Parameter(Mandatory=$true)][ValidateSet('Up','Down')][string]$Direction,
-    [string]$OutputPath = (Join-Path $PSScriptRoot 'cm400-motor-commands.jsonl')
+    [string]$OutputPath
 )
 $ErrorActionPreference = 'Stop'
+if (-not $OutputPath) { $OutputPath = Join-Path $PSScriptRoot 'cm400-motor-commands.jsonl' }
 if (-not ('Cm400Research.Probe' -as [type])) {
     Add-Type -Path @((Join-Path $PSScriptRoot 'CameraProbe.cs'), (Join-Path $PSScriptRoot 'CameraMotor.cs'))
 }

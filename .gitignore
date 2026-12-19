@@ -16,6 +16,16 @@
 /Test-CM400Candidate.ps1
 /CM400-Research.ps1
 /Open-CM400-Research.cmd
+/CameraTiltInspection.cs
+/CameraLiftTelemetry.cs
+/CameraReverseTrial.cs
+/CameraZeroTrial.cs
+/CameraValue03Trial.cs
+/Inspect-CM400Tilt.ps1
+/Observe-CM400Lift.ps1
+/Invoke-CM400ReverseTrial.ps1
+/Invoke-CM400ZeroTrial.ps1
+/Invoke-CM400Value03Trial.ps1
 
 /dist/
 *.zip

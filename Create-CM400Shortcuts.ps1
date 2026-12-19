@@ -16,7 +16,7 @@ try {
             $cameraShortcut.Arguments='-NoProfile -STA -WindowStyle Hidden -ExecutionPolicy Bypass -File "'+$cameraLauncher+'"'
             $cameraShortcut.WorkingDirectory=$PSScriptRoot
             if (Test-Path -LiteralPath $cameraIcon) { $cameraShortcut.IconLocation=$cameraIcon+',0' }
-            $cameraShortcut.Description='创维 CM400 升降、变焦和画面控制'
+            $cameraShortcut.Description='创维 CM400 升降、电动俯仰、变焦与画面控制'
             $cameraShortcut.WindowStyle=7
             $cameraShortcut.Save()
             Write-Output $cameraShortcutPath
